@@ -1,0 +1,62 @@
+/* Убираем стандартные отступы*/
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+input, button {
+   border: none;
+   outline: none;
+   font-family: inherit;
+   font-size: inherit;
+}
+
+#ContactForm {
+   width: 100%;
+   max-width: 400px;
+   margin: 10px;
+   padding: 20px;
+   background: rgb(252, 114, 2);
+   border: solid;
+   border-color: rgb(0, 0, 0);
+   border-radius: 20px;
+
+   background-image: url("img/prog.png");
+   background-position: center;
+   background-repeat: no-repeat;
+}
+
+label {
+   display: block;
+   margin-top: 10px;
+   margin-bottom: 5px;
+   font-weight: bold;
+}
+
+input {
+   width: 100%;
+   padding: 4px;
+   border: 3px solid black;
+   border-radius: 10px;
+}
+
+input:focus {
+   border-color: rgb(0, 0, 0);
+   box-shadow: 0 0 5px gray;
+   background-color: rgb(240, 203, 148);
+}
+
+button {
+   width: 100%;
+   margin: 5px;
+   margin-left: 5px;
+   margin-right: 5px;
+   border: 3px solid black;
+   border-radius: 10px;
+   background-color: gray;
+}
+
+button:hover {
+   background-color: rgb(255, 255, 255);
+}

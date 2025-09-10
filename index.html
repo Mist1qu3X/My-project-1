@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - Название вашего сайта</title>
+    <meta name="description" content="Краткое описание главной страницы вашего сайта">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel = "stylesheet" href = "../static/style.css">
+    <script src = "script.js"></script>
+</head>
+<body>
+    <!--Шапка сайта-->
+    <header>
+        <a href="/">Главная страница нашего сайта</a>
+        <nav>
+            <ul>
+                <li><a href="/">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Добро пожаловать на наш сайт!</h1>
+
+        <section>
+            <h2>Наши услуги</h2>
+            <p>Услуги компании..... описание услуг</p>
+            <a href="#contacts">Свяжитесь с нами для консультации</a>
+        </section>
+        <section id="portfolio">
+            <h2>Портфолио</h2>
+            <p>Описание портфолио</p>
+        </section>
+        <section id="contacts">
+            <h2>Контакты</h2>
+            <p>Наш телефон.....</p>
+        </section>
+        <h1>Форама обратной связи</h1>
+        <form id = "ContactForm">
+            <label for = "name">Имя пользователя</label>
+            <input type = "text" id = "name" name = "username" placeholder="Иван Иванов" required>
+
+            <label for = "phone">Номер телефона</label>
+            <input type = "text" id = "phone" name = "phone" type = "tel" inputmode = "tel" placeholder="+7 (999) 999-99-99" required>
+
+            <label for = "email">Электронная почта</label>
+            <input type = "text" id = "email" name = "email" placeholder="ivanov@mail.com" required>
+
+            <label for = "cource">Выберите курс:</label>
+            <select id = "cource" name = "cource">
+                <option value = "">--</option>
+                <option value = "1">1 курс</option>
+                <option value = "2">2 курс</option>
+                <option value = "3">3 курс</option>
+                <option value = "4">4 курс</option>
+                <option value = "other">Другое</option>
+            </select>
+
+
+            <label for = "message">Ваше обращение</label>
+            <textarea id = "message" name = "message" rows = "2" required></textarea>
+
+            <button type = "submit">Отправить</button>
+            <button type = "reset">Очистить</button>
+        </form>
+
+        <img src = "../static/img/image.png" alt = "Картинка рабочего стола" width = "500" height = "360" loading = "lazy">
+        <div class = "media">
+            <iframe width="720" height="405" src="https://rutube.ru/play/embed/ce97e109b234e0d1831def695e95455d/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Название вашего сайта. Все права защищены.</p>
+        <p>Телефон: +7 (123) 456-78-90</p>
+    </footer>
+</body>
+</html>
